@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Café - Menú Completo & Artesanal</title>
+    <meta name="description" content="Café artesanal, capuchinos, malteadas, pastelería casera">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <a href="#inicio" class="logo">
+                    <img src="img/logo.jpg" alt="Logo Aroma Café" class="logo-img">
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><button class="nav-btn menu-trigger" id="menuBtn">Menú Completo</button></li>
+                    <li><button class="nav-btn about-trigger" id="aboutBtn">Acerca de Nosotros</button></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">AROMA CAFÉ</h1>
+            <p class="hero-subtitle">El arte del café artesanal</p>
+            <p class="hero-description">Descubre nuestro menú completo con cafés clásicos, capuchinos especiales y malteadas irresistibles</p>
+            <div class="hero-buttons">
+                <button class="hero-cta menu-trigger" id="heroMenuBtn">Ver Menú Completo</button>
+                <button class="hero-cta-secondary about-trigger" id="heroAboutBtn">Conócenos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DESTACADA -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Nuestras Especialidades</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">Cafés Clásicos</div>
+                    <h3>Café, Cortado, Lágrima</h3>
+                    <p>Tradición en cada sorbo</p>
+                    <button class="feature-btn menu-trigger" data-category="cafes">Ver Todos</button>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">Capuchinos</div>
+                    <h3>Tradicional, Crema, Chocolate</h3>
+                    <p>Espuma perfecta</p>
+                    <button class="feature-btn menu-trigger" data-category="capuchinos">Ver Todos</button>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">Malteadas</div>
+                    <h3>Frutilla, Bombón, Clásica</h3>
+                    <p>Refresco irresistible</p>
+                    <button class="feature-btn menu-trigger" data-category="malteadas">Ver Todos</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL MENÚ COMPLETO -->
+    <div id="menuModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Menú Completo</h2>
+                <button class="modal-close" id="menuClose">×</button>
+            </div>
+            <div class="modal-body">
+                <!-- CAFÉS CLÁSICOS -->
+                <div class="menu-category" data-category="cafes">
+                    <div class="category-header">
+                        <img src="img/cafes-clasicos.jpg" alt="Cafés Clásicos">
+                        <div class="category-overlay">
+                            <h3>Cafés Clásicos</h3>
+                            <p>Tradición en cada sorbo</p>
+                        </div>
+                    </div>
+                    <div class="products-list">
+                        <div class="product-item">
+                            <span class="product-name">Café Americano</span>
+                            <span class="product-price">$2.500</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Cortado</span>
+                            <span class="product-price">$2.800</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Lágrima</span>
+                            <span class="product-price">$2.700</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CAPUCHINOS -->
+                <div class="menu-category" data-category="capuchinos">
+                    <div class="category-header">
+                        <img src="img/capuchinos.jpg" alt="Capuchinos">
+                        <div class="category-overlay">
+                            <h3>Capuchinos</h3>
+                            <p>Crema perfecta</p>
+                        </div>
+                    </div>
+                    <div class="products-list">
+                        <div class="product-item">
+                            <span class="product-name">Capuchino Tradicional</span>
+                            <span class="product-price">$3.200</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Con Crema</span>
+                            <span class="product-price">$3.500</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">De Chocolate</span>
+                            <span class="product-price">$3.800</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MALTEADAS -->
+                <div class="menu-category" data-category="malteadas">
+                    <div class="category-header">
+                        <img src="img/malteadas.jpg" alt="Malteadas">
+                        <div class="category-overlay">
+                            <h3>Malteadas</h3>
+                            <p>Irresistibles</p>
+                        </div>
+                    </div>
+                    <div class="products-list">
+                        <div class="product-item">
+                            <span class="product-name">Frutilla</span>
+                            <span class="product-price">$4.500</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Bombón</span>
+                            <span class="product-price">$4.800</span>
+                        </div>
+                        <div class="product-item">
+                            <span class="product-name">Clásica</span>
+                            <span class="product-price">$4.200</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL ACERCA DE NOSOTROS -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Acerca de Nosotros</h2>
+                <button class="modal-close" id="aboutClose">×</button>
+            </div>
+            <div class="modal-body about-modal">
+                <div class="about-hero">
+                    <div class="about-image">
+                        <img src="img/about.jpg" alt="Aroma Café Interior">
+                    </div>
+                    <div class="about-intro">
+                        <h3>Desde 2020 creando experiencias</h3>
+                        <p><strong>Aroma Café</strong> nació del sueño de <strong>María y Lucas</strong>, dos hermanos apasionados por el café que querían llevar el auténtico sabor artesanal a cada esquina de la ciudad.</p>
+                        <p>Seleccionamos <strong>granos premium</strong> de Colombia, Brasil y Etiopía, tostados artesanalmente en nuestro taller. Cada taza es una obra de arte creada por baristas apasionados.</p>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Tazas Diarias</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Variedades</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Años</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfacción</div>
+                    </div>
+                </div>
+
+                <h3 class="testimonials-title">Lo que dicen nuestros clientes</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <blockquote>"El mejor capuchino de la ciudad. Ambiente perfecto."</blockquote>
+                        <cite>- Sofía Martínez</cite>
+                    </div>
+                    <div class="testimonial-card">
+                        <blockquote>"Malteadas adictivas. Calidad premium siempre."</blockquote>
+                        <cite>- Diego López</cite>
+                    </div>
+                    <div class="testimonial-card">
+                        <blockquote>"Mi lugar favorito diario. Excelente todo."</blockquote>
+                        <cite>- Carla Gómez</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Tu email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Tu mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Aroma Café</h3>
+                    <p>Donde cada taza cuenta una historia</p>
+                </div>
+                <div class="footer-links">
+                    <button class="footer-btn menu-trigger" id="footerMenuBtn">Menú Completo</button>
+                    <button class="footer-btn about-trigger" id="footerAboutBtn">Acerca de Nosotros</button>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                    <a href="#" aria-label="WhatsApp">WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Aroma Café. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
